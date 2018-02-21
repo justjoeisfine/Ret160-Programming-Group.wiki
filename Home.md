@@ -2,6 +2,8 @@ Welcome to the Ret160-Programming-Group wiki!
 Topics Here
 * Platforms
 * Cloud
-* IoT1. 
+* IoT 
 *Programming
+* Code
+* Report
 
