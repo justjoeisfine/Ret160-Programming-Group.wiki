@@ -1,3 +1,6 @@
+Assembly: Nick, Wyatt, Stephan, Brandon, Kyle, Eric
+Electronics: Wyatt, Stephan, Eric, Ryan, Joe
+
 Cloud Storage provides a REST API and command line tool to create, share, and manage your data.
 
 Identifying your project
